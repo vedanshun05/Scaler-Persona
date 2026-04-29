@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Scaler Persona-Based AI Chatbot
 
-## Getting Started
+A highly authentic persona-based AI chatbot built using Next.js and Google Gemini. This application allows users to interact with three distinct personalities from Scaler/InterviewBit: Anshuman Singh, Abhimanyu Saxena, and Kshitij Mishra.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Three Authentic Personas**: Deeply researched system prompts for Anshuman, Abhimanyu, and Kshitij.
+- **Persona Switching**: Seamlessly switch between personalities with a single click.
+- **AI-Powered Conversations**: Powered by Google Gemini for highly engaging and context-aware responses.
+- **Suggestion Chips**: Quick-start questions tailored to each persona.
+- **Responsive UI**: Fully optimized for both mobile and desktop experiences.
+- **Typing Indicators**: Smooth visual feedback during AI response generation.
+- **Conversation Reset**: Reset the chat history whenever a persona is switched or manually.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **AI Engine**: [Google Gemini 1.5 Flash](https://ai.google.dev/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Deployment**: [Vercel](https://vercel.com/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Installation & Setup
 
-## Learn More
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd scaler-chatbot
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Set up environment variables**
+   Create a `.env.local` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-## Deploy on Vercel
+## 🧪 Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project is ready to be deployed on Vercel. Simply connect your GitHub repository to Vercel, and it will automatically handle the build and deployment process. Ensure you add your `GEMINI_API_KEY` to the Vercel environment variables.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📝 Documentation
+
+- **Prompts**: Detailed explanation and annotation of the system prompts used can be found in [prompts.md](./prompts.md).
+- **Reflection**: A reflection on the prompt engineering process and the GIGO principle is available in [reflection.md](./reflection.md).
+
+---
+Built as part of the Scaler Academy Assignment.
