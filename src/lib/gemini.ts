@@ -91,6 +91,9 @@ export async function getChatResponse(
   return { text, reasoning: "" };
 }
 
+// Legacy alias for compatibility
+export const getGeminiChatResponse = getChatResponse;
+
 async function getCoTResponse(
   systemPrompt: string,
   history: ChatMessage[],
